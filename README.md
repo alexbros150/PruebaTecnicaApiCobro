@@ -33,7 +33,7 @@ Servicio REST desarrollado con Spring Boot para gestionar clientes, registrar co
 ## Requisitos previos
 
 - Java 21
-- MySQL 8
+- MySQL 8.0
 - MySQL Workbench
 - Maven Wrapper incluido en el proyecto
 
@@ -61,6 +61,10 @@ Todos los endpoints requieren el header:
 Authorization: Bearer lagirontokenTest
 
 ## Decisiones técnicas y trade-offs
+# IDE Utilizado 
+Se utilizó Visual Studio Code por su ligereza y soporte multilenguaje.
+Como trade-off, se pierde integración avanzada con Spring comparado con IntelliJ IDEA, pero se compensa con extensiones como Spring Boot Extension Pack y REST Client.
+
 ## Spring Boot
 
 Se utilizó Spring Boot por su rapidez para construir APIs REST, integración con JPA, validaciones y facilidad de configuración.
