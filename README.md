@@ -34,6 +34,7 @@ Servicio REST desarrollado con Spring Boot para gestionar clientes, registrar co
 
 - Java 21
 - MySQL 8
+- MySQL Workbench
 - Maven Wrapper incluido en el proyecto
 
 ## Configuración de base de datos
@@ -42,7 +43,7 @@ Crear la base de datos:
 
 ```sql
 CREATE DATABASE cobros_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-
+```
 ## Ejecutar la aplicación con el comando:
 
 .\mvnw clean spring-boot:run
