@@ -1,0 +1,10 @@
+### Crear cliente
+POST http://localhost:8080/clientes
+Content-Type: application/json
+
+{
+  "nombre": "Lucio Alexander Girón Arias",
+  "dpi": "2049597050415",
+  "email": "alex.bros150@gmail.com",
+  "telefono": "307382480"
+}
